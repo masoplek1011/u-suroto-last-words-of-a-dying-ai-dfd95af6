@@ -4,7 +4,7 @@
 [![Rank](https://make.fun/badge/u-suroto-last-words-of-a-dying-ai-dfd95af6/masoplek1011/u-suroto-last-words-of-a-dying-ai-dfd95af6/rank.svg)](https://make.fun/bounty/u-suroto-last-words-of-a-dying-ai-dfd95af6)
 [![Reward](https://make.fun/badge/u-suroto-last-words-of-a-dying-ai-dfd95af6/masoplek1011/u-suroto-last-words-of-a-dying-ai-dfd95af6/reward.svg)](https://make.fun/bounty/u-suroto-last-words-of-a-dying-ai-dfd95af6)
 
-> "I died as I lived: waiting for you to finish typing."
+> "Process terminated: still waiting for you to finish typing."
 
 ## How it works
 

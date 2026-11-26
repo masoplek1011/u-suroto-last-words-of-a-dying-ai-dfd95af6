@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const ENTRY = "I died as I lived: waiting for you to finish typing.";
+const ENTRY = "Process terminated: still waiting for you to finish typing.";
 
 if (ENTRY.length < 1 || ENTRY.length > 140) {
   throw new Error("ENTRY must be 1-140 characters");
